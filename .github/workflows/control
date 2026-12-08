@@ -1,0 +1,10 @@
+Package: com.custom.screentranslator
+Name: ScreenTranslator
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Description: Công cụ dịch màn hình toàn diện dùng Apple Vision OCR cho iOS 17.
+Maintainer: Developer
+Author: Developer
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000)
+
